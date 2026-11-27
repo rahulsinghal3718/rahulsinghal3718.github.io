@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rahul Singhal</title>
+<meta name="description" content="Rahul Singhal is the founder of Richa Group, Delhi, an expert in B2B mobile electronics and CCTV components, and the author of Mission Make in India.">
+<meta name="author" content="Rahul Singhal">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Rahul Singhal, Founder of Richa Group and Author">
+<meta property="og:description" content="Entrepreneur, founder of Richa Group and author of Mission Make in India.">
+<meta property="og:image" content="img/hero.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Rahul Singhal",
+  "jobTitle": "Founder, Richa Group",
+  "description": "Founder of Richa Group (Richa Global Sales), a B2B importer, wholesaler and trader of mobile electronics and CCTV components in Delhi, and author of Mission Make in India.",
+  "image": "img/hero.jpg",
+  "email": "mailto:md@richagroup.co",
+  "worksFor": { "@type": "Organization", "name": "Richa Global Sales", "url": "https://www.richagroup.co" },
+  "sameAs": [
+    "https://www.linkedin.com/in/rahul-singhal-3b7115221/",
+    "https://www.instagram.com/singhal2588/",
+    "https://youtube.com/@path_for_your_destination",
+    "https://x.com/RSinghal18875",
+    "https://www.facebook.com/rahul.singhal.391082",
+    "https://www.amazon.in/Mission-Make-India-Rahul-Singhal/dp/9358952199"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a fixed command bar that never leaves the screen, then alternating
+   navy "stage" bands and bright bands; cards tilt in 3D, photo rails move on their own. */
+:root {
+  color-scheme: light;
+  --night: #081029;        /* stage navy */
+  --night-2: #0f1b45;
+  --paper: #f5f7fc;        /* bright band */
+  --card: #ffffff;
+  --ink: #0e1530;
+  --ink-soft: #505a78;
+  --line: #d7dcec;
+  --blue: #2b4cc0;         /* logo blue */
+  --gold: #f3bc3f;         /* trophy gold */
+  --gold-deep: #b98a2c;
+  --wa: #1faa59;           /* WhatsApp action, semantic */
+  --display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --body: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --gutter: clamp(16px, 4.5vw, 56px);
+  --max: 1200px;
+  --bar: 64px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--bar) + 16px); }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+img, video { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+h1, h2, h3, h4 { font-family: var(--display); font-weight: 700; line-height: 1.1; margin: 0; text-wrap: balance; letter-spacing: 0; }
+p { margin: 0; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+.eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--blue); }
+.dark .eyebrow { color: var(--gold); }
+section { padding: clamp(56px, 8vw, 104px) 0; }
+.dark { background: var(--night); color: #fff; }
+.head { display: grid; gap: 12px; max-width: 760px; margin-bottom: clamp(28px, 4vw, 48px); }
+.head h2 { font-size: clamp(36px, 5.6vw, 64px); }
+.head p { color: var(--ink-soft); font-size: 18.5px; }
+.dark .head p { color: #c5cbe0; }
+
+/* ---------- fixed bar ---------- */
+.bar { position: sticky; top: 0; z-index: 30; background: rgba(8,16,41,.94); backdrop-filter: blur(10px); color: #fff; border-bottom: 1px solid #22306a; }
+.bar .wrap { display: flex; align-items: center; gap: 10px; min-height: var(--bar); max-width: 1320px; }
+.bar .logo { flex: none; background: #fff; border-radius: 8px; padding: 4px 8px; display: block; }
+.bar .logo img { height: 40px; width: auto; }
+.bar nav { flex: 1 1 auto; min-width: 0; display: flex; justify-content: safe center; gap: clamp(7px, 1vw, 15px); overflow-x: auto; scrollbar-width: none; }
+.bar nav::-webkit-scrollbar { display: none; }
+.bar nav a { flex: none; font-size: 13px; font-weight: 600; text-decoration: none; color: #cfd5ea; padding: 8px 2px; border-bottom: 2px solid transparent; }
+.bar nav a:hover { color: #fff; border-bottom-color: var(--gold); }
+.icons { display: flex; gap: 6px; list-style: none; margin: 0; padding: 0; flex: none; }
+.icons a { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; border: 1px solid #33427f; color: #fff; transition: transform .15s, background .15s, border-color .15s; }
+.icons a:hover { transform: translateY(-2px); background: var(--gold); border-color: var(--gold); color: var(--night); }
+.icons a.wa { background: var(--wa); border-color: var(--wa); }
+.icons a.wa:hover { background: #25c869; border-color: #25c869; color: #fff; }
+.icons svg { width: 18px; height: 18px; }
+
+.bar nav a { display: inline-flex; align-items: center; gap: 5px; }
+.ni { width: 15px; height: 15px; color: var(--gold); flex: none; }
+.bar .wrap { padding-left: 20px; padding-right: 20px; max-width: 1440px; }
+@media (max-width: 1500px) { .bar .icons .opt { display: none; } }
+@media (max-width: 1240px) {
+  .bar .wrap { flex-wrap: wrap; padding-top: 8px; padding-bottom: 4px; row-gap: 2px; }
+  .bar nav { order: 3; flex-basis: 100%; justify-content: safe center; }
+  .bar .icons { margin-left: auto; }
+  .bar .icons .opt { display: block; }
+  :root { --bar: 104px; }
+}
+@media (max-width: 480px) { .bar .icons .opt { display: none; } }
+
+/* social icons in each network's own colour */
+.icons a[aria-label] { color: #fff; border-color: transparent; }
+.icons a[aria-label="WhatsApp"] { background: #25d366; }
+.icons a[aria-label="Email"] { background: #ea4335; }
+.icons a[aria-label="Instagram"] { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%); }
+.icons a[aria-label="YouTube"] { background: #ff0000; }
+.icons a[aria-label="LinkedIn"] { background: #0a66c2; }
+.icons a[aria-label="X (Twitter)"] { background: #000; border-color: #5b6384; }
+.icons a[aria-label="Facebook"] { background: #1877f2; }
+.icons a[aria-label]:hover { color: #fff; border-color: #fff; transform: translateY(-3px) scale(1.08); filter: brightness(1.1); }
+.icons a[aria-label="WhatsApp"]:hover { background: #25d366; }
+.icons a[aria-label="Email"]:hover { background: #ea4335; }
+.icons a[aria-label="Instagram"]:hover { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%); }
+.icons a[aria-label="YouTube"]:hover { background: #ff0000; }
+.icons a[aria-label="LinkedIn"]:hover { background: #0a66c2; }
+.icons a[aria-label="X (Twitter)"]:hover { background: #000; }
+.icons a[aria-label="Facebook"]:hover { background: #1877f2; }
+
+/* ---------- hero ---------- */
+.hero { background: radial-gradient(60% 70% at 78% 40%, #1a2c6e 0, transparent 70%), var(--night); color: #fff; padding: clamp(36px, 6vw, 80px) 0 0; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(20px, 4vw, 56px); align-items: center; }
+.hero-copy { display: grid; gap: 20px; padding-bottom: clamp(36px, 6vw, 72px); min-width: 0; }
+.hero h1 { font-size: clamp(50px, 8.4vw, 108px); line-height: .98; font-weight: 800; }
+.hero h1 span { display: block; background: linear-gradient(100deg, #ffe08a, var(--gold) 45%, #d99a1f); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .14em; margin-bottom: -.1em; }
+.role { font-size: clamp(18px, 2vw, 22px); font-weight: 600; color: #fff; }
+.statement { font-size: clamp(16.5px, 1.7vw, 19px); color: #d5daec; max-width: 36em; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.chips li { font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 999px; background: rgba(243,188,63,.12); border: 1px solid rgba(243,188,63,.45); color: #ffe6a6; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { display: inline-flex; align-items: center; gap: 9px; font-weight: 700; font-size: 16px; text-decoration: none; padding: 13px 22px; border-radius: 10px; border: 2px solid transparent; cursor: pointer; font-family: inherit; transition: transform .15s, box-shadow .15s, background .15s; }
+.btn:hover { transform: translateY(-2px); }
+.btn svg { width: 19px; height: 19px; }
+.btn.gold { background: var(--gold); color: #1b1300; box-shadow: 0 10px 24px -10px rgba(243,188,63,.8); }
+.btn.wa { background: var(--wa); color: #fff; box-shadow: 0 10px 24px -10px rgba(31,170,89,.8); }
+.btn.ghost { border-color: #4a5aa0; color: #fff; }
+.btn.ghost:hover { border-color: #fff; }
+.btn.blue { background: var(--blue); color: #fff; }
+
+.stage3d { perspective: 1100px; align-self: center; min-width: 0; }
+.portrait { position: relative; max-width: 420px; margin: 0 auto clamp(36px, 6vw, 72px); transform-style: preserve-3d; transition: transform .2s ease-out; }
+.portrait img { position: relative; z-index: 2; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 26px; border: 3px solid rgba(243,188,63,.75); box-shadow: 0 40px 70px -30px rgba(0,0,0,.9), 0 0 0 10px rgba(243,188,63,.08); }
+.ring { position: absolute; left: 50%; top: 98%; border-radius: 50%; border: 2px solid rgba(243,188,63,.55); transform-style: preserve-3d; }
+.ring.r1 { width: 104%; aspect-ratio: 1; margin: -52% 0 0 -52%; transform: rotateX(68deg) rotateZ(0deg); animation: spin 22s linear infinite; }
+.ring.r2 { width: 84%; aspect-ratio: 1; margin: -42% 0 0 -42%; border-color: rgba(120,160,255,.5); transform: rotateX(74deg) rotateY(18deg); animation: spin2 30s linear infinite reverse; }
+.ring::after { content: ""; position: absolute; top: -6px; left: 50%; width: 10px; height: 10px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 14px 4px rgba(243,188,63,.7); }
+@keyframes spin { to { transform: rotateX(68deg) rotateZ(360deg); } }
+@keyframes spin2 { to { transform: rotateX(74deg) rotateY(18deg) rotateZ(360deg); } }
+
+/* ---------- numbers ---------- */
+.numbers { background: var(--night-2); color: #fff; padding: 0; border-top: 1px solid #22306a; }
+.numbers dl { margin: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.numbers dl > div { padding: 26px 16px; }
+.numbers dl > div + div { border-left: 1px solid #263573; }
+.numbers dt { font-family: var(--display); font-weight: 800; font-size: clamp(30px, 3.6vw, 46px); line-height: 1; color: var(--gold); font-variant-numeric: tabular-nums; }
+.numbers dt small { font-size: .42em; font-weight: 700; letter-spacing: .06em; margin-left: 4px; color: #ffe6a6; }
+.numbers dd { margin: 8px 0 0; font-size: 14.5px; line-height: 1.35; color: #c9cfe6; }
+
+.facets { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; perspective: 1200px; }
+.facets li { background: var(--night); color: #cdd3ea; border-radius: 16px; padding: 22px 18px; font-size: 15.5px; line-height: 1.45; border-top: 4px solid var(--gold); box-shadow: 0 20px 34px -24px rgba(14,21,48,.7); transition: transform .2s ease-out; }
+.facets b { display: block; font-family: var(--display); font-size: 21px; line-height: 1.1; color: #fff; margin-bottom: 8px; }
+.gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.gallery .slot { aspect-ratio: 3 / 4; }
+.sub-head { font-size: clamp(26px, 3.2vw, 36px); margin-top: clamp(40px, 6vw, 64px); }
+.quick { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.quick a { color: #cfd5ea; text-decoration: none; font-weight: 600; }
+.quick a:hover { color: var(--gold); }
+
+/* ---------- journey ---------- */
+.phases { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2vw, 22px); perspective: 1200px; }
+.phase { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px 22px 26px; display: grid; gap: 10px; align-content: start; position: relative; box-shadow: 0 20px 34px -26px rgba(14,21,48,.5); transform-style: preserve-3d; transition: transform .2s ease-out, box-shadow .2s; }
+.phase:hover { box-shadow: 0 30px 44px -24px rgba(14,21,48,.55); }
+.phase .yr { font-family: var(--display); font-weight: 800; font-size: 40px; line-height: 1; color: var(--blue); }
+.phase .ph { font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-deep); }
+.phase h3 { font-size: 23px; }
+.phase p { color: var(--ink-soft); font-size: 16px; }
+.phase.now { background: var(--night); color: #fff; border-color: var(--night); }
+.phase.now .yr { color: var(--gold); }
+.phase.now .ph { color: #ffe6a6; }
+.phase.now p { color: #cdd3ea; }
+
+.systems { background: #e9eefb; border-top: 1px solid var(--line); }
+.sys-head { display: flex; gap: clamp(18px, 4vw, 44px); align-items: center; flex-wrap: wrap; margin-bottom: clamp(28px, 4vw, 44px); }
+.sys-head .big { font-family: var(--display); font-weight: 800; font-size: clamp(96px, 16vw, 190px); line-height: .8; color: var(--blue); font-variant-numeric: tabular-nums; }
+.sys-head .head { flex: 1 1 320px; }
+.sys-grid { columns: 3 280px; column-gap: 18px; }
+.sys { break-inside: avoid; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 20px 16px; margin-bottom: 18px; box-shadow: 0 18px 30px -26px rgba(14,21,48,.5); }
+.sys h3 { font-size: 21px; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding-bottom: 10px; border-bottom: 2px solid var(--gold); }
+.sys h3 span { font-size: 15px; color: var(--blue); font-variant-numeric: tabular-nums; }
+.sys ul { list-style: none; margin: 10px 0 0; padding: 0; }
+.sys li { padding: 7px 0 7px 22px; position: relative; font-size: 15.5px; font-weight: 500; line-height: 1.35; border-bottom: 1px dashed var(--line); }
+.sys li:last-child { border-bottom: 0; }
+.sys li::before { content: ""; position: absolute; left: 2px; top: 13px; width: 9px; height: 9px; border-radius: 50%; background: var(--wa); box-shadow: 0 0 0 3px rgba(31,170,89,.18); }
+
+.r-wrap { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(24px, 5vw, 64px); align-items: center; }
+.r-wrap > * { min-width: 0; }
+.r-art { width: 100%; max-width: 520px; height: auto; display: block; margin: 0 auto; filter: drop-shadow(0 30px 34px rgba(14,21,48,.28)); }
+.r-art image, .r-art path { transition: opacity .2s; }
+.r-badge circle { fill: #fff; stroke: var(--gold-deep); stroke-width: 2; }
+.r-badge text { font-family: var(--display); font-weight: 800; font-size: 17px; fill: var(--ink); }
+.r-ph { font-family: var(--body); font-weight: 700; font-size: 15px; letter-spacing: .18em; fill: #3b2a00; }
+.r-22 { font-family: var(--display); font-weight: 800; font-size: 64px; fill: var(--gold); }
+.r-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.r-steps li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 14px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.r-steps li:last-child { border-bottom: 0; }
+.r-steps .n { width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--gold-deep); display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 17px; background: #fff; }
+.r-steps .yr { font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); }
+.r-steps h3 { font-size: 22px; margin: 3px 0 4px; }
+.r-steps p:last-child { color: var(--ink-soft); font-size: 15.5px; line-height: 1.5; }
+
+/* ---------- legacy ---------- */
+.legacy-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); align-items: center; }
+.legacy-grid > * { min-width: 0; }
+.prose { display: grid; gap: 16px; max-width: 36em; }
+.dark .prose p { color: #d0d6ea; }
+.logo-card { background: #fff; border-radius: 16px; padding: 22px; max-width: 440px; display: block; box-shadow: 0 30px 50px -28px rgba(0,0,0,.8); }
+.tags { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tags li { font-size: 13.5px; font-weight: 600; padding: 6px 12px; border-radius: 999px; border: 1px solid #3a4a8c; color: #dfe4f5; }
+.slots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.slot { aspect-ratio: 4 / 3; border: 2px dashed #46579f; border-radius: 14px; display: grid; place-items: center; text-align: center; padding: 14px; color: #aab3d6; font-size: 14.5px; font-weight: 600; }
+.slot.light { border-color: #b9c2dd; color: #6d7694; background: #fff; }
+.slot span { display: block; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
+.slot.light span { color: var(--gold-deep); }
+
+/* ---------- words ---------- */
+.words { background: linear-gradient(120deg, #233fae, #1a2c7a 60%, #0f1b45); color: #fff; }
+.words blockquote { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(32px, 5.4vw, 66px); line-height: 1.02; max-width: 16em; }
+.words blockquote em { font-style: normal; color: var(--gold); }
+.creed { list-style: none; margin: clamp(28px, 4vw, 44px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.creed li { border-top: 3px solid var(--gold); padding-top: 14px; color: #e3e7f6; font-size: 17px; }
+.creed b { display: block; font-family: var(--display); font-size: 22px; margin-bottom: 4px; color: #fff; }
+
+/* ---------- rails (auto-moving) ---------- */
+.rail-box { position: relative; }
+.rail { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 6px 2px 18px; }
+.rail::-webkit-scrollbar { display: none; }
+.rail > * { scroll-snap-align: start; flex: none; }
+.rail-nav { display: flex; gap: 10px; justify-content: flex-end; margin-bottom: 14px; }
+.rail-nav button { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--line); background: var(--card); color: var(--ink); font-size: 20px; cursor: pointer; display: grid; place-items: center; }
+.rail-nav button:hover { border-color: var(--blue); color: var(--blue); }
+.dark .rail-nav button { background: transparent; border-color: #3a4a8c; color: #fff; }
+.dark .rail-nav button:hover { border-color: var(--gold); color: var(--gold); }
+.shot { width: min(78vw, 340px); margin: 0; }
+.shot.wide { width: min(86vw, 520px); }
+.shot img, .shot .slot { width: 100%; height: 360px; object-fit: cover; border-radius: 16px; }
+.shot .slot { aspect-ratio: auto; }
+.shot figcaption { font-size: 14.5px; color: var(--ink-soft); margin-top: 10px; font-weight: 500; }
+
+/* ---------- awards ---------- */
+.awards { list-style: none; margin: 0; padding: 0; perspective: 1400px; }
+.award { width: min(80vw, 330px); background: linear-gradient(180deg, #14224f, #0c1637); border: 1px solid #2a3a7c; border-radius: 18px; padding: 14px 14px 20px; display: grid; gap: 8px; align-content: start; transform-style: preserve-3d; transition: transform .2s ease-out; }
+.award .pic { height: 300px; border-radius: 12px; overflow: hidden; display: grid; place-items: center;
+  background: radial-gradient(60% 45% at 25% 25%, #fff7de 0, transparent 70%), linear-gradient(180deg, #efe5d2, #e0cba6); }
+.award .pic img { max-width: 86%; max-height: 86%; width: auto; height: auto; background: #fff; padding: 5px; border: 5px solid #c79a3a; border-image: linear-gradient(135deg, #8c6a1e, #f7df8f 45%, #b98a2c 70%, #f3d57a) 1; box-shadow: 0 20px 28px -14px rgba(60,40,0,.6); }
+.award .pic.full img { max-width: none; max-height: none; width: 100%; height: 100%; object-fit: cover; padding: 0; border: 0; box-shadow: none; }
+.award .by { font-size: 12.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-top: 8px; }
+.award h3 { font-size: 23px; color: #fff; }
+.award p:last-child { font-size: 15px; color: #c5cbe0; }
+
+/* ---------- book ---------- */
+.book-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(24px, 5vw, 64px); align-items: center; }
+.book-grid > * { min-width: 0; }
+.book-photo { border-radius: 18px; box-shadow: 0 30px 50px -30px rgba(14,21,48,.7); width: 100%; }
+.cover-row { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; }
+.cover-row > div { flex: 1 1 220px; min-width: 0; display: grid; gap: 10px; }
+.cover { width: 140px; border-radius: 4px; box-shadow: 0 16px 30px -12px rgba(14,21,48,.7); transform: perspective(700px) rotateY(-14deg); }
+.book-grid h3 { font-size: clamp(32px, 4.2vw, 50px); color: var(--blue); }
+.sub { font-weight: 600; font-size: 18.5px; }
+.cap { font-size: 13.5px; color: var(--ink-soft); margin-top: 10px; }
+
+/* ---------- voice ---------- */
+.voice-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1fr); gap: clamp(14px, 2vw, 22px); align-items: start; }
+.voice-grid > * { min-width: 0; margin: 0; }
+.yt { background: linear-gradient(150deg, #14224f, #0c1637); border: 1px solid #2a3a7c; border-radius: 18px; padding: 28px; display: grid; gap: 14px; align-content: center; min-height: 100%; }
+.yt h3 { font-size: 30px; }
+.yt p { color: #c5cbe0; }
+.voice-grid video { width: 100%; aspect-ratio: 478 / 850; object-fit: cover; border-radius: 18px; background: #000; }
+.voice-grid figcaption { font-size: 14.5px; color: #c5cbe0; margin-top: 10px; }
+
+.shorts-title { font-size: clamp(24px, 3vw, 32px); margin: clamp(36px, 5vw, 56px) 0 16px; }
+.shorts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+.shorts a { position: relative; aspect-ratio: 9 / 16; display: block; overflow: hidden; text-decoration: none; border-radius: 18px; color: #fff; background: #0c1637; border: 1px solid #2a3a7c; transition: transform .15s, border-color .15s; }
+.shorts a:hover { transform: translateY(-4px); border-color: var(--gold); }
+.shorts a img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.shorts a::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,16,41,0) 40%, rgba(8,16,41,.96) 88%); }
+.shorts .play { position: absolute; z-index: 2; left: 50%; top: 42%; transform: translate(-50%, -50%); width: 58px; height: 58px; border-radius: 50%; background: #e02f22; display: grid; place-items: center; box-shadow: 0 12px 24px -8px rgba(0,0,0,.7); }
+.shorts .play svg { width: 28px; height: 28px; }
+.shorts .cap { position: absolute; z-index: 2; left: 12px; right: 12px; bottom: 12px; display: grid; gap: 4px; }
+.shorts b { font-family: var(--display); font-size: 16.5px; line-height: 1.15; color: #fff; font-weight: 800; text-shadow: 0 1px 6px rgba(0,0,0,.8); }
+.shorts small { font-size: 12.5px; color: #d5daec; }
+.shorts { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+.shorts .more { aspect-ratio: 9 / 16; }
+.short-frame { width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 18px; background: #000; display: block; }
+.shorts .more { aspect-ratio: 9 / 13; border: 2px dashed #46579f; border-radius: 18px; display: grid; place-items: center; text-align: center; color: #aab3d6; font-size: 14px; font-weight: 600; padding: 12px; }
+
+/* ---------- people ---------- */
+.quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.quotes .slot { aspect-ratio: auto; min-height: 150px; }
+.note { font-size: 14.5px; color: var(--ink-soft); margin-top: 16px; }
+
+.tcard { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.tcard img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 20%; }
+.tcard figcaption { padding: 14px 16px 16px; font-size: 14.5px; font-weight: 600; color: var(--ink-soft); }
+.tcard span { display: block; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-deep); margin-bottom: 4px; }
+
+.family { background: #e9eefb; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.fam-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(24px, 5vw, 64px); align-items: center; }
+.fam-grid > * { min-width: 0; }
+.fam-grid img { width: 100%; border-radius: 20px; border: 6px solid #fff; box-shadow: 0 30px 50px -30px rgba(14,21,48,.7); }
+.gratitude { background: #fff; border-top: 1px solid var(--line); }
+.g-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.g-grid figure { margin: 0; min-width: 0; }
+.g-grid img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 22%; border-radius: 14px; }
+.g-grid figcaption { text-align: center; font-weight: 700; font-size: 15px; margin-top: 10px; color: var(--ink-soft); }
+
+/* ---------- coffee / contact ---------- */
+.coffee { background: radial-gradient(50% 80% at 12% 20%, #1a2c6e 0, transparent 70%), var(--night); color: #fff; }
+.coffee-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); align-items: start; }
+.coffee-grid > * { min-width: 0; }
+.coffee h2 { font-size: clamp(40px, 6.4vw, 78px); }
+.coffee h2 em { font-style: normal; color: var(--gold); }
+.coffee .lead { color: #d0d6ea; font-size: 18.5px; margin: 16px 0 26px; max-width: 30em; }
+form.meet { background: #fff; color: var(--ink); border-radius: 18px; padding: clamp(20px, 3vw, 30px); display: grid; gap: 14px; box-shadow: 0 30px 60px -30px rgba(0,0,0,.9); }
+form.meet h3 { font-size: 26px; }
+form.meet label { display: grid; gap: 6px; font-size: 14px; font-weight: 700; }
+form.meet input, form.meet select, form.meet textarea { font: inherit; font-weight: 500; padding: 11px 12px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); width: 100%; }
+form.meet textarea { min-height: 76px; resize: vertical; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+.fine { font-size: 13px; color: var(--ink-soft); }
+
+.follow { background: var(--night-2); color: #fff; padding: 34px 0; border-top: 1px solid #22306a; }
+.follow .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.follow h2 { font-size: 26px; }
+.follow .icons a { width: 46px; height: 46px; }
+.follow .icons svg { width: 22px; height: 22px; }
+.foot { background: var(--night); color: #9aa3c4; font-size: 14px; padding: 22px 0 96px; border-top: 1px solid #22306a; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+.foot b { color: #fff; }
+
+/* floating buttons, always on screen */
+.float { position: fixed; right: 16px; bottom: 16px; z-index: 40; display: grid; gap: 10px; justify-items: end; }
+.float a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; font-weight: 700; font-size: 15px; color: #fff; border-radius: 999px; padding: 12px 16px; box-shadow: 0 14px 28px -10px rgba(0,0,0,.6); }
+.float a svg { width: 22px; height: 22px; }
+.float .f-wa { background: var(--wa); }
+.float .f-chat { background: var(--blue); }
+
+@media (max-width: 980px) {
+  .bar .wrap { flex-wrap: wrap; padding-top: 8px; padding-bottom: 4px; row-gap: 2px; }
+  .bar nav { order: 3; flex-basis: 100%; justify-content: flex-start; }
+  .bar .icons { margin-left: auto; }
+  :root { --bar: 104px; }
+  .numbers dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .numbers dl > div { border-left: 0 !important; border-top: 1px solid #263573; }
+  .numbers dl > div:nth-child(even) { border-left: 1px solid #263573 !important; }
+  .numbers dl > div:last-child { grid-column: 1 / -1; }
+  .phases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .facets { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .g-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .voice-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .voice-grid .yt { grid-column: 1 / -1; }
+}
+@media (max-width: 760px) {
+  .hero .wrap, .legacy-grid, .book-grid, .coffee-grid, .r-wrap, .fam-grid { grid-template-columns: minmax(0, 1fr); }
+  .g-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .r-art { max-width: 380px; }
+  .hero-copy { padding-bottom: 8px; }
+  .portrait { max-width: 340px; }
+  .creed, .quotes { grid-template-columns: minmax(0, 1fr); }
+  .icons a { width: 32px; height: 32px; }
+  .bar .logo img { height: 32px; }
+  .float a span { display: none; }
+  .float a { padding: 14px; }
+}
+@media (max-width: 480px) {
+  .phases { grid-template-columns: minmax(0, 1fr); }
+  .bar .icons .opt { display: none; }
+  .two { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ring { animation: none; }
+  .btn, .icons a, .phase, .award, .portrait { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.4-.2-2.8.7.8-2.7-.3-.4A8.2 8.2 0 0 1 12 3.800Zm-3 3.900c-.3 0-.6.1-.8.400-.4.500-1 1.200-1 2.400s.9 2.500 1.100 2.800c.2.300 1.900 3 4.700 4.100 2.300.900 2.800.700 3.300.600.600-.1 1.700-.700 1.900-1.400.200-.600.200-1.200.100-1.300l-.500-.300-1.900-.900c-.300-.100-.500-.100-.700.200l-.800 1c-.200.200-.300.200-.600.100-.300-.200-1.200-.500-2.300-1.500-.800-.700-1.400-1.700-1.600-2-.100-.300 0-.400.200-.600l.400-.500.300-.500v-.500l-.900-2c-.200-.500-.400-.500-.600-.500Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.200" cy="6.800" r="1.300" fill="currentColor"/></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><rect x="2.500" y="5.500" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="m10 9 5.500 3-5.500 3z"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M7 10h2v7H7zM8 6.600a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400ZM11 10h2v1c.400-.700 1.200-1.200 2.200-1.200 1.700 0 2.300 1.100 2.300 2.800V17h-2v-3.900c0-.800-.300-1.400-1.100-1.400-.900 0-1.400.600-1.400 1.500V17h-2z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" d="M5 4.500 19 19.500M19 4.500 5 19.500"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.500 21v-7.500h2.600l.400-3h-3V8.600c0-.900.300-1.500 1.600-1.500h1.500V4.400c-.300 0-1.200-.100-2.200-.100-2.200 0-3.700 1.300-3.700 3.800v2.400H8v3h2.700V21z"/></symbol>
+    <symbol id="i-ytf" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M6.500 5.500h11a4 4 0 0 1 4 4v5a4 4 0 0 1-4 4h-11a4 4 0 0 1-4-4v-5a4 4 0 0 1 4-4ZM10 8.800v6.400l5.600-3.200Z"/></symbol>
+    <symbol id="n-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.500 12 4l9 7.500M5.500 10v10h13V10M10 20v-6h4v6"/></symbol>
+    <symbol id="n-journey" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h12l-2.500 4 2.500 4H5"/></symbol>
+    <symbol id="n-systems" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M18 7h2M4 17h3M12 17h8"/><circle cx="15.500" cy="7" r="2.500"/><circle cx="9.500" cy="17" r="2.500"/></symbol>
+    <symbol id="n-legacy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12M3 21h18M9.500 21v-6h5v6"/></symbol>
+    <symbol id="n-moments" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13.500" r="3.500"/></symbol>
+    <symbol id="n-awards" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.500 20h7M10 17h4"/></symbol>
+    <symbol id="n-family" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.500-4.600-7.500-10.200A4.200 4.200 0 0 1 12 7.200a4.200 4.200 0 0 1 7.500 2.600C19.500 15.400 12 20 12 20z"/></symbol>
+    <symbol id="n-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5a2 2 0 0 1 2-2h12v15H7a2 2 0 0 0-2 2zM5 20a2 2 0 0 0 2 2h12v-4"/></symbol>
+    <symbol id="n-voice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4M9 21h6"/></symbol>
+    <symbol id="n-contact" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
+  </defs>
+</svg>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="https://www.richagroup.co" target="_blank" rel="noopener" aria-label="Richa Group website"><img src="img/richa-group-logo.jpg" alt="Richa Group" width="737" height="338"></a>
+    <nav aria-label="Sections">
+      <a href="#home"><svg class="ni" aria-hidden="true"><use href="#n-home"/></svg>Home</a>
+      <a href="#journey"><svg class="ni" aria-hidden="true"><use href="#n-journey"/></svg>Journey</a>
+      <a href="#systems"><svg class="ni" aria-hidden="true"><use href="#n-systems"/></svg>Systems</a>
+      <a href="#legacy"><svg class="ni" aria-hidden="true"><use href="#n-legacy"/></svg>Legacy</a>
+      <a href="#moments"><svg class="ni" aria-hidden="true"><use href="#n-moments"/></svg>Moments</a>
+      <a href="#awards"><svg class="ni" aria-hidden="true"><use href="#n-awards"/></svg>Awards</a>
+      <a href="#family"><svg class="ni" aria-hidden="true"><use href="#n-family"/></svg>Family</a>
+      <a href="#book"><svg class="ni" aria-hidden="true"><use href="#n-book"/></svg>Book</a>
+      <a href="#voice"><svg class="ni" aria-hidden="true"><use href="#n-voice"/></svg>Voice</a>
+      <a href="#contact"><svg class="ni" aria-hidden="true"><use href="#n-contact"/></svg>Contact</a>
+    </nav>
+    <ul class="icons" aria-label="Connect with Rahul">
+      <li><a class="wa" href="https://wa.me/919555500200" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a></li>
+      <li><a href="mailto:md@richagroup.co" aria-label="Email"><svg><use href="#i-mail"/></svg></a></li>
+      <li><a href="https://www.instagram.com/singhal2588/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a></li>
+      <li><a href="https://youtube.com/@path_for_your_destination" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#i-ytf"/></svg></a></li>
+      <li class="opt"><a href="https://www.linkedin.com/in/rahul-singhal-3b7115221/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a></li>
+      <li class="opt"><a href="https://x.com/RSinghal18875" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg><use href="#i-x"/></svg></a></li>
+      <li class="opt"><a href="https://www.facebook.com/rahul.singhal.391082" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow" style="color:var(--gold)">Founder · Richa Group</p>
+        <h1>Rahul <span>Singhal</span></h1>
+        <p class="role">Entrepreneur, author and automation-first business builder</p>
+        <p class="statement">I am an expert in B2B mobile electronics and CCTV components as an importer, wholesaler and trader, and a recognised leader in the industry. We have served 2,459++ customers across 5++ countries, and my company now runs on 100% automation.</p>
+        <ul class="chips" aria-label="Recognition">
+          <li>Guinness World Records participant</li>
+          <li>FC21 Financial Control</li>
+          <li>BCI Master of Business</li>
+          <li>IndiaMART TrustSEAL</li>
+          <li>Published author</li>
+        </ul>
+        <div class="cta">
+          <a class="btn wa" href="https://wa.me/919555500200" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Chat on WhatsApp</a>
+          <a class="btn gold" href="#contact">Book a meeting</a>
+          <a class="btn ghost" href="#journey">My journey</a>
+        </div>
+      </div>
+      <div class="stage3d">
+        <div class="portrait" data-tilt="7">
+          <span class="ring r1" aria-hidden="true"></span>
+          <span class="ring r2" aria-hidden="true"></span>
+          <img src="img/hero.jpg" alt="Rahul Singhal in a white jacket and blue convocation cap" width="900" height="1125">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="numbers" aria-label="Numbers">
+    <div class="wrap">
+      <dl>
+        <div><dt>2,459++</dt><dd>Customers served</dd></div>
+        <div><dt>18.7B++<small>USDT</small></dt><dd>Revenue generated for our customers</dd></div>
+        <div><dt>5++</dt><dd>Countries served</dd></div>
+        <div><dt>23++</dt><dd>Years of business experience</dd></div>
+        <div><dt>100%</dt><dd>Automation, running on autopilot</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <section id="facets" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Facets of a builder</p>
+        <h2>Five roles, one person</h2>
+      </div>
+      <ul class="facets">
+        <li data-tilt="6"><b>Entrepreneur</b>Founder of Richa Group, with 23++ years in business.</li>
+        <li data-tilt="6"><b>B2B electronics expert</b>Importer, wholesaler and trader of mobile and CCTV components.</li>
+        <li data-tilt="6"><b>Author</b>Wrote Mission Make in India, the first book on this industry.</li>
+        <li data-tilt="6"><b>Automation builder</b>Runs the company on FMS, checklists and delegation.</li>
+        <li data-tilt="6"><b>Lifelong learner</b>Business Mastery, Financial Control and AI, all after 20 years in trade.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="journey">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">The journey</p>
+        <h2>The road so far</h2>
+        <p>Seven moments that shaped the R in Rahul. For 21 years I worked the way most businessmen do. Then I went back to learning, and rebuilt the company so it runs without me standing over it.</p>
+      </div>
+      <div class="r-wrap">
+        <svg class="r-art" viewBox="40 20 520 680" role="img" aria-label="The letter R built from seven photos of Rahul Singhal's journey"><defs><linearGradient id="rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3bc3f"/><stop offset="1" stop-color="#b98a2c"/></linearGradient><clipPath id="r1"><path d="M60 366H170V680H60Z"/></clipPath><clipPath id="r2"><path d="M60 40H170V354H60Z"/></clipPath><clipPath id="r3"><path d="M182 40H300V150H182ZM300.0 40.0A180 180 0 0 1 452.6 124.6L359.4 182.9A70 70 0 0 0 300.0 150.0Z"/></clipPath><clipPath id="r4"><path d="M460.4 138.3A180 180 0 0 1 460.4 301.7L362.4 251.8A70 70 0 0 0 362.4 188.2Z"/></clipPath><clipPath id="r5"><path d="M182 290H300V400H182ZM452.6 315.4A180 180 0 0 1 300.0 400.0L300.0 290.0A70 70 0 0 0 359.4 257.1Z"/></clipPath><clipPath id="r6"><path d="M215 412H335L433 540H313Z"/></clipPath><clipPath id="r7"><path d="M322 552H442L540 680H420Z"/></clipPath></defs><path d="M60 366H170V680H60Z" fill="url(#rg)"/><text x="115" y="520" text-anchor="middle" class="r-ph" transform="rotate(-90 115 520)">PHOTO TO ADD</text><path d="M60 366H170V680H60Z" fill="none" stroke="rgba(243,188,63,.9)" stroke-width="2"/><image href="img/r-office.jpg" x="60" y="40" width="110" height="314" preserveAspectRatio="xMidYMin slice" clip-path="url(#r2)"/><path d="M60 40H170V354H60Z" fill="none" stroke="rgba(243,188,63,.9)" stroke-width="2"/><image href="img/m-bci-cert.jpg" x="182" y="40" width="275" height="150" preserveAspectRatio="xMidYMid slice" clip-path="url(#r3)"/><path d="M182 40H300V150H182ZM300.0 40.0A180 180 0 0 1 452.6 124.6L359.4 182.9A70 70 0 0 0 300.0 150.0Z" fill="none" stroke="rgba(243,188,63,.9)" stroke-width="2"/><image href="img/certificate.jpg" x="355" y="135" width="130" height="170" preserveAspectRatio="xMidYMid slice" clip-path="url(#r4)"/><path d="M460.4 138.3A180 180 0 0 1 460.4 301.7L362.4 251.8A70 70 0 0 0 362.4 188.2Z" fill="none" stroke="rgba(243,188,63,.9)" stroke-width="2"/><image href="img/book-launch.jpg" x="182" y="290" width="275" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#r5)"/><path d="M182 290H300V400H182ZM452.6 315.4A180 180 0 0 1 300.0 400.0L300.0 290.0A70 70 0 0 0 359.4 257.1Z" fill="none" stroke="rgba(243,188,63,.9)" stroke-width="2"/><path d="M215 412H335L433 540H313Z" fill="#0f1b45"/><text x="318" y="498" text-anchor="middle" class="r-22">22</text><path d="M215 412H335L433 540H313Z" fill="none" stroke="rgba(243,188,63,.9)" stroke-width="2"/><image href="img/hero.jpg" x="322" y="552" width="220" height="128" preserveAspectRatio="xMidYMid slice" clip-path="url(#r7)"/><path d="M322 552H442L540 680H420Z" fill="none" stroke="rgba(243,188,63,.9)" stroke-width="2"/><g class="r-badge"><circle cx="115" cy="650" r="17"/><text x="115" y="656" text-anchor="middle">1</text></g><g class="r-badge"><circle cx="115" cy="326" r="17"/><text x="115" y="332" text-anchor="middle">2</text></g><g class="r-badge"><circle cx="215" cy="72" r="17"/><text x="215" y="78" text-anchor="middle">3</text></g><g class="r-badge"><circle cx="452" cy="220" r="17"/><text x="452" y="226" text-anchor="middle">4</text></g><g class="r-badge"><circle cx="215" cy="368" r="17"/><text x="215" y="374" text-anchor="middle">5</text></g><g class="r-badge"><circle cx="262" cy="436" r="17"/><text x="262" y="442" text-anchor="middle">6</text></g><g class="r-badge"><circle cx="498" cy="656" r="17"/><text x="498" y="662" text-anchor="middle">7</text></g></svg>
+        <ol class="r-steps">
+          <li><span class="n">1</span><div><p class="yr">21 years</p><h3>The Lala company years</h3><p>A traditional, owner-run business. Every order, price and payment passed through me.</p></div></li>
+          <li><span class="n">2</span><div><p class="yr">2018</p><h3>Into B2B electronics</h3><p>My brother-in-law encouraged me to start in electronics components. Mobile and CCTV parts became our field.</p></div></li>
+          <li><span class="n">3</span><div><p class="yr">Year 22</p><h3>Back to learning</h3><p>I joined the Business Mastery Program and became a Master of Business, then completed Financial Control 21.</p></div></li>
+          <li><span class="n">4</span><div><p class="yr">April 2025</p><h3>Part of a world record</h3><p>One of 126,151 learners in a Guinness World Records title for the largest online AI lesson in 24 hours.</p></div></li>
+          <li><span class="n">5</span><div><p class="yr">Author</p><h3>Mission Make in India</h3><p>My book on the mobile electronics and CCTV B2B industry, launched on the Cordelia Cruise.</p></div></li>
+          <li><span class="n">6</span><div><p class="yr">Year 23</p><h3>100% automation</h3><p>22 FMS, sheets and scorecards run the company. A responsible team serves every customer, on autopilot.</p></div></li>
+          <li><span class="n">7</span><div><p class="yr">Today</p><h3>Building for the next phase</h3><p>Sharing what I learned with other business owners, and working towards electronics made in India.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="systems" class="systems">
+    <div class="wrap">
+      <div class="sys-head">
+        <p class="big" aria-hidden="true">22</p>
+        <div class="head" style="margin:0">
+          <p class="eyebrow">How autopilot works</p>
+          <h2>22 systems run the company</h2>
+          <p>Every repeat task at Richa Global Sales has its own FMS (flow management system), sheet or scorecard. The work moves through the system, and the team is accountable to it.</p>
+        </div>
+      </div>
+      <div class="sys-grid">
+        <div class="sys"><h3>Sales and orders <span>8</span></h3><ul><li>Order to Delivery FMS</li><li>Estimate Order FMS</li><li>Pending / PDC / Short Sales Orders (MDO) FMS</li><li>Enquiry and On-Time Delivery Sheet</li><li>Orders for China (Internal) FMS</li><li>CRM: Complete Sales Data</li><li>Meta Lead Sheet</li><li>Meta Ads Client Contacts</li></ul></div>
+        <div class="sys"><h3>Customer care <span>3</span></h3><ul><li>KYC Clients Form</li><li>Complaint FMS</li><li>Help Request FMS</li></ul></div>
+        <div class="sys"><h3>Operations <span>5</span></h3><ul><li>IMS Sheet</li><li>BVI FMS</li><li>PMS: Project Management System</li><li>Maintenance FMS</li><li>Pulkit FMS (RGS)</li></ul></div>
+        <div class="sys"><h3>Compliance and vehicles <span>4</span></h3><ul><li>Compliance FMS</li><li>Vehicle Insurance / Pollution FMS</li><li>Vehicle Challan FMS</li><li>Vehicle Repair / Service FMS</li></ul></div>
+        <div class="sys"><h3>People and discipline <span>2</span></h3><ul><li>All Employees MIS + EM Scoring (Weekly Report)</li><li>RGS Non-Negotiable Points</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="legacy" class="dark">
+    <div class="wrap">
+      <div class="legacy-grid">
+        <div class="prose">
+          <p class="eyebrow">Building legacies</p>
+          <h2 style="font-size:clamp(36px,5.6vw,64px)">The legacy of Richa</h2>
+          <p>Richa Group imports, trades and wholesales the small parts that phones and cameras depend on. Repair shops, CCTV installers, distributors and cable manufacturers buy from us in bulk.</p>
+          <p>Our motto is on the logo: In Automation, With Leadership.</p>
+          <ul class="tags" aria-label="Product ranges">
+            <li>BNC</li><li>DC</li><li>HDMI</li><li>Type-C</li><li>Charger pins</li><li>iPhone connectors</li><li>Data cables</li><li>PVC &amp; TPE wire</li>
+          </ul>
+          <div class="cta" style="margin-top:8px">
+            <a class="btn gold" href="https://www.richagroup.co" target="_blank" rel="noopener">Visit www.richagroup.co</a>
+          </div>
+        </div>
+        <div style="display:grid;gap:16px">
+          <a class="logo-card" href="https://www.richagroup.co" target="_blank" rel="noopener"><img src="img/richa-group-logo.jpg" alt="Richa Group logo with the line In Automation, With Leadership" width="737" height="338" loading="lazy"></a>
+          <div class="slots">
+            <div class="slot"><div><span>Photo to add</span>Our office</div></div>
+            <div class="slot"><div><span>Photo to add</span>Our factory</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="words" aria-label="Words to live by">
+    <div class="wrap">
+      <p class="eyebrow" style="color:var(--gold);margin-bottom:16px">Words I live by</p>
+      <blockquote>We don't just supply components. <em>We power connections.</em></blockquote>
+      <ul class="creed">
+        <li><b>Serve the trade</b>Every shopkeeper and installer who buys from us should grow with us.</li>
+        <li><b>Build systems</b>A business that depends on one person cannot serve thousands.</li>
+        <li><b>Make in India</b>Our industry can build here what it imports today.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="moments">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">On stage, at sea, on the road</p>
+        <h2>Moments and milestones</h2>
+      </div>
+      <div class="rail-box" data-auto>
+        <div class="rail-nav"><button type="button" data-prev aria-label="Previous photos">‹</button><button type="button" data-next aria-label="Next photos">›</button></div>
+        <div class="rail" tabindex="0" aria-label="Moments photo slider">
+          <figure class="shot wide"><img src="img/book-launch.jpg" alt="Rahul Singhal on stage with his book at the Grand Book Launch on the Cordelia Cruise" width="1600" height="1067" loading="lazy"><figcaption>Grand Book Launch, Cordelia Cruise</figcaption></figure>
+          <figure class="shot"><img src="img/m-stairs.jpg" alt="Rahul Singhal seated on a staircase aboard the Cordelia Cruise, holding his book" width="478" height="850" loading="lazy"><figcaption>Aboard the Cordelia Cruise</figcaption></figure>
+          <figure class="shot"><img src="img/m-deck.jpg" alt="Rahul Singhal on the deck of the Cordelia Cruise" width="478" height="850" loading="lazy"><figcaption>On deck, book in hand</figcaption></figure>
+          <figure class="shot"><div class="slot light"><div><span>Photo to add</span>Early business years</div></div><figcaption>Where it started</figcaption></figure>
+          <figure class="shot"><div class="slot light"><div><span>Photo to add</span>At an exhibition stall</div></div><figcaption>Exhibitions</figcaption></figure>
+          <figure class="shot"><div class="slot light"><div><span>Photo to add</span>Team at work</div></div><figcaption>The team</figcaption></figure>
+          <figure class="shot wide"><img src="img/m-bci-cert.jpg" alt="Rahul Singhal in a convocation cap receiving his framed Certificate of Mastery on stage" width="1280" height="854" loading="lazy"><figcaption>Receiving the Certificate of Mastery, Business Mastery Program</figcaption></figure>
+          <figure class="shot"><img src="img/m-tiger.jpg" alt="Rahul Singhal in sunglasses sitting beside a tiger" width="900" height="1350" loading="lazy"><figcaption>A moment with a tiger</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="awards" class="dark">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Awards and recognition</p>
+        <h2>Earned along the way</h2>
+      </div>
+      <div class="rail-box" data-auto>
+        <div class="rail-nav"><button type="button" data-prev aria-label="Previous awards">‹</button><button type="button" data-next aria-label="Next awards">›</button></div>
+        <ul class="rail awards" tabindex="0" aria-label="Awards slider">
+          <li class="award" data-tilt="8">
+            <div class="pic"><img src="img/certificate.jpg" alt="Guinness World Records participation certificate issued to Rahul Singhal" width="748" height="1204" loading="lazy"></div>
+            <p class="by">April 2025 · Guinness World Records</p>
+            <h3>Part of a world record</h3>
+            <p>One of 126,151 learners in the largest multi-level online AI lesson in 24 hours, a title achieved by Microsoft.</p>
+          </li>
+          <li class="award" data-tilt="8">
+            <div class="pic full"><img src="img/cert-fc21.jpg" alt="Financial Control 21 trophy naming Mr. Rahul Singhal and Richa Global Sales as an FC21 Certified Company" width="900" height="1350" loading="lazy"></div>
+            <p class="by">2026 · Financial Control 21</p>
+            <h3>FC21 Certified Company</h3>
+            <p>Completed the Advanced Cash Flow Mastery Program.</p>
+          </li>
+          <li class="award" data-tilt="8">
+            <div class="pic"><img src="img/cert-bci.jpg" alt="Certificate of Mastery from Business Coaching India naming Rahul Singhal a Master of Business, 2026" width="1200" height="835" loading="lazy"></div>
+            <p class="by">2026 · Business Coaching India</p>
+            <h3>Master of Business</h3>
+            <p>Certificate of Mastery, Business Mastery Program, New Delhi.</p>
+          </li>
+          <li class="award" data-tilt="8">
+            <div class="pic"><img src="img/cert-indiamart.jpg" alt="IndiaMART TrustSEAL Certificate of Trust awarded to Richa Global Sales" width="800" height="1278" loading="lazy"></div>
+            <p class="by">2026–2027 · IndiaMART</p>
+            <h3>TrustSEAL verified</h3>
+            <p>GST registration, bank account and business address verified.</p>
+          </li>
+          <li class="award" data-tilt="8">
+            <div class="pic full"><img src="img/award-convergence.jpg" alt="Acrylic tree trophy from Convergence India Expo and the 8th Smart Cities India Expo" width="1000" height="750" loading="lazy"></div>
+            <p class="by">Convergence India Expo</p>
+            <h3>Exhibitor memento</h3>
+            <p>Convergence India and the 8th Smart Cities India Expo, organised by ITPO and Exhibitions India Group.</p>
+          </li>
+          <li class="award" data-tilt="8">
+            <div class="pic full"><img src="img/award-expo.jpg" alt="Acrylic tree trophy with organisers ITPO and Exhibitions India Group" width="1000" height="914" loading="lazy"></div>
+            <p class="by">ITPO · Exhibitions India Group</p>
+            <h3>Exhibitor memento</h3>
+            <p>Presented by the organisers for exhibiting at their expo.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="family" class="family">
+    <div class="wrap">
+      <div class="fam-grid">
+        <img src="img/family.jpg" alt="Rahul Singhal with his family in festive dress beside a grand staircase" width="1400" height="934" loading="lazy">
+        <div class="prose">
+          <p class="eyebrow">Family</p>
+          <h2 style="font-size:clamp(34px,5vw,58px)">The roots behind the work</h2>
+          <p style="color:var(--ink-soft)">My family stood with me through every phase, from the long hours of the early years to the day the business could run on its own. Whatever I build, I build for them and with their blessings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="wrap">
+      <div class="book-grid">
+        <figure style="margin:0">
+          <img class="book-photo" src="img/book-launch.jpg" alt="Rahul Singhal holding Mission Make in India at its launch" width="1600" height="1067" loading="lazy">
+          <figcaption class="cap">Grand Book Launch on the Cordelia Cruise. Photo: Srishti Manchanda Photography.</figcaption>
+        </figure>
+        <div class="prose">
+          <p class="eyebrow">The book</p>
+          <div class="cover-row">
+            <img class="cover" src="img/book-cover.jpg" alt="Front cover of Mission Make in India by Rahul Singhal" width="420" height="566" loading="lazy">
+            <div>
+              <h3>Mission Make in India</h3>
+              <p class="sub">An Architect's Blueprint for Electronics Sovereignty. A B2B Success Model.</p>
+            </div>
+          </div>
+          <p style="color:var(--ink-soft)">India's first book on the mobile electronics and CCTV B2B industry. I wrote it to share a B2B success model from my years in the components trade, and a Vision 2030 for electronics made in India.</p>
+          <div class="cta"><a class="btn blue" href="https://www.amazon.in/Mission-Make-India-Rahul-Singhal/dp/9358952199" target="_blank" rel="noopener">Buy on Amazon India</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voice" class="dark">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Voice and vision</p>
+        <h2>Watch and listen</h2>
+        <p>Talks, interviews and short videos for business owners and teams.</p>
+      </div>
+      <div class="voice-grid">
+        <div class="yt">
+          <h3>Path for Your Destination</h3>
+          <p>My YouTube channel. Full-length videos and interviews will be listed here.</p>
+          <div class="cta"><a class="btn gold" href="https://youtube.com/@path_for_your_destination" target="_blank" rel="noopener"><svg><use href="#i-yt"/></svg>Open YouTube channel</a></div>
+        </div>
+        <figure>
+          <video controls preload="none" playsinline poster="img/poster-cruise.jpg" aria-label="Short video from the book launch on the Cordelia Cruise"><source src="media/cruise-launch.mp4" type="video/mp4"></video>
+          <figcaption>Short · Book launch at sea</figcaption>
+        </figure>
+        <figure>
+          <video controls muted preload="none" playsinline poster="img/poster-intro.jpg" aria-label="Short video of Rahul Singhal introducing the company"><source src="media/company-intro.mp4" type="video/mp4"></video>
+          <figcaption>Short · Introducing the company</figcaption>
+        </figure>
+      </div>
+      <h3 class="shorts-title">Shorts on YouTube</h3>
+      <ul class="shorts">
+        <li><a href="https://youtube.com/shorts/CRjs-JxgKvA" target="_blank" rel="noopener"><img src="img/short1.jpg" alt="A worker moving packed cartons on a trolley in the warehouse" width="531" height="947" loading="lazy"><span class="play" aria-hidden="true"><svg><use href="#i-yt"/></svg></span><span class="cap"><b>Inside the warehouse</b><small>Watch on YouTube</small></span></a></li>
+        <li><a href="https://youtube.com/shorts/Nz8lchmcdk0" target="_blank" rel="noopener"><img src="img/short2.jpg" alt="A speaker on the floor at an AI summit" width="531" height="947" loading="lazy"><span class="play" aria-hidden="true"><svg><use href="#i-yt"/></svg></span><span class="cap"><b>AI Summit 2026: My 15-Day 100% Automation Challenge</b><small>Watch on YouTube</small></span></a></li>
+        <li><a href="https://youtube.com/shorts/mSLNM79iX6Q" target="_blank" rel="noopener"><img src="img/short3.jpg" alt="Rahul Singhal being interviewed about mobile electronics components" width="531" height="947" loading="lazy"><span class="play" aria-hidden="true"><svg><use href="#i-yt"/></svg></span><span class="cap"><b>Mobile Electronics Components at Richa Global Sales</b><small>Watch on YouTube</small></span></a></li>
+        <li><a href="https://youtube.com/shorts/CDdkNPE9ZXE" target="_blank" rel="noopener"><img src="img/short4.jpg" alt="Rahul Singhal speaking in front of display shelves" width="531" height="947" loading="lazy"><span class="play" aria-hidden="true"><svg><use href="#i-yt"/></svg></span><span class="cap"><b>30 June 2026</b><small>Watch on YouTube</small></span></a></li>
+        <li class="more"><span>More shorts to add</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="people">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Love from people</p>
+        <h2>What customers and partners say</h2>
+      </div>
+      <div class="quotes">
+        <figure class="tcard"><img src="img/t-office.jpg" alt="Rahul Singhal with a visitor at his office" width="900" height="814" loading="lazy"><figcaption><span>To add</span>Name, role and his words about Rahul sir</figcaption></figure>
+        <div class="slot light"><div><span>To add</span>Partner or mentor testimonial</div></div>
+        <div class="slot light"><div><span>To add</span>Team member's words</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gratitude" class="gratitude">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Gratitude gallery</p>
+        <h2>People I am grateful to have met</h2>
+        <p>Mentors, guides and inspiring people along the way.</p>
+      </div>
+      <div class="g-grid">
+        <figure><img src="img/m-seminar.jpg" alt="Rahul Singhal giving a thumbs up beside a man in a grey blazer at a seminar" width="900" height="744" loading="lazy"><figcaption>Name to add</figcaption></figure>
+        <figure><img src="img/m-alumni.jpg" alt="Rahul Singhal wearing an event lanyard beside a man in a blue blazer" width="900" height="1200" loading="lazy"><figcaption>Name to add</figcaption></figure>
+        <figure><img src="img/m-event.jpg" alt="Rahul Singhal wearing a name badge, standing with a young man and a man in a navy suit" width="900" height="1200" loading="lazy"><figcaption>Name to add</figcaption></figure>
+        <figure><img src="img/m-studio.jpg" alt="Rahul Singhal in a checked blazer beside a man in a purple varsity jacket" width="960" height="960" loading="lazy"><figcaption>Name to add</figcaption></figure>
+        <figure><img src="img/m-store.jpg" alt="Rahul Singhal and his family with a man in a blue tracksuit inside a store" width="768" height="768" loading="lazy"><figcaption>Name to add</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="coffee">
+    <div class="wrap">
+      <div class="coffee-grid">
+        <div>
+          <p class="eyebrow" style="color:var(--gold)">Get in touch</p>
+          <h2>Let's talk <em>over coffee</em></h2>
+          <p class="lead">For business, collaboration, speaking or the book. Message me directly, or pick a time and I will confirm it.</p>
+          <div class="cta">
+            <a class="btn wa" href="https://wa.me/919555500200" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp me</a>
+            <a class="btn ghost" href="mailto:md@richagroup.co"><svg><use href="#i-mail"/></svg>md@richagroup.co</a>
+          </div>
+        </div>
+        <form class="meet" id="meet">
+          <h3>Book a meeting</h3>
+          <div class="two">
+            <label for="m-name">Your name<input id="m-name" name="name" autocomplete="name" required></label>
+            <label for="m-company">Company<input id="m-company" name="company" autocomplete="organization"></label>
+          </div>
+          <div class="two">
+            <label for="m-date">Preferred date<input id="m-date" name="date" type="date"></label>
+            <label for="m-topic">Purpose<select id="m-topic" name="topic"><option>Business enquiry</option><option>Collaboration</option><option>Speaking invitation</option><option>About the book</option><option>Other</option></select></label>
+          </div>
+          <label for="m-note">Message<textarea id="m-note" name="note"></textarea></label>
+          <a class="btn wa" id="m-send" href="https://wa.me/919555500200" target="_blank" rel="noopener" style="justify-content:center"><svg><use href="#i-wa"/></svg>Send request on WhatsApp</a>
+          <p class="fine">Your details open in WhatsApp as a ready message. Nothing is sent until you press send there.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="follow">
+    <div class="wrap">
+      <h2>Follow Rahul Singhal</h2>
+      <ul class="icons" aria-label="Social media">
+        <li><a href="https://www.instagram.com/singhal2588/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a></li>
+        <li><a href="https://youtube.com/@path_for_your_destination" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#i-ytf"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/in/rahul-singhal-3b7115221/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a></li>
+        <li><a href="https://x.com/RSinghal18875" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg><use href="#i-x"/></svg></a></li>
+        <li><a href="https://www.facebook.com/rahul.singhal.391082" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a></li>
+        <li><a class="wa" href="https://wa.me/919555500200" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a></li>
+        <li><a href="mailto:md@richagroup.co" aria-label="Email"><svg><use href="#i-mail"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <nav class="quick" aria-label="Quick links"><a href="#home">Home</a><a href="#journey">Journey</a><a href="#legacy">Legacy</a><a href="#moments">Moments</a><a href="#awards">Awards</a><a href="#book">Book</a><a href="#voice">Voice</a><a href="#contact">Contact</a></nav>
+    <span>© 2026 <b>Rahul Singhal</b>. All rights reserved.</span>
+    <span>Event photography: Srishti Manchanda Photography</span>
+  </div>
+</footer>
+
+<div class="float">
+  <a class="f-chat" href="#contact"><svg><use href="#i-chat"/></svg><span>Book a meeting</span></a>
+  <a class="f-wa" href="https://wa.me/919555500200" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+</div>
+
+<script>
+(function () {
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Photo and award rails: move on their own, pause on hover or focus, arrows and keys work.
+  document.querySelectorAll('.rail-box').forEach(function (box) {
+    var rail = box.querySelector('.rail');
+    function step(dir) {
+      var first = rail.children[0];
+      var w = first ? first.getBoundingClientRect().width + 18 : 320;
+      var max = rail.scrollWidth - rail.clientWidth - 4;
+      var next = rail.scrollLeft + dir * w;
+      if (dir > 0 && rail.scrollLeft >= max) next = 0;
+      if (dir < 0 && rail.scrollLeft <= 4) next = max;
+      rail.scrollTo({ left: next, behavior: calm ? 'auto' : 'smooth' });
+    }
+    box.querySelector('[data-prev]').addEventListener('click', function () { step(-1); });
+    box.querySelector('[data-next]').addEventListener('click', function () { step(1); });
+    rail.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+    });
+    if (calm || !box.hasAttribute('data-auto')) return;
+    var hold = false;
+    ['pointerenter', 'focusin', 'touchstart'].forEach(function (ev) { box.addEventListener(ev, function () { hold = true; }, { passive: true }); });
+    ['pointerleave', 'focusout'].forEach(function (ev) { box.addEventListener(ev, function () { hold = false; }); });
+    setInterval(function () {
+      var r = box.getBoundingClientRect();
+      if (!hold && r.top < window.innerHeight && r.bottom > 0) step(1);
+    }, 2600);
+  });
+
+  // 3D tilt on cards and the portrait.
+  if (!calm && window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('[data-tilt]').forEach(function (el) {
+      var max = parseFloat(el.getAttribute('data-tilt')) || 6;
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        el.style.transform = 'rotateY(' + (x * max * 2).toFixed(2) + 'deg) rotateX(' + (-y * max * 2).toFixed(2) + 'deg) translateZ(8px)';
+      });
+      el.addEventListener('pointerleave', function () { el.style.transform = ''; });
+    });
+  }
+
+  // YouTube shorts: where the host allows it (a normal website), show each video's
+  // thumbnail and play it inside the page on click. Otherwise the card stays a link.
+  document.querySelectorAll('.shorts a').forEach(function (a) {
+    var m = a.href.match(/shorts\/([\w-]+)/); if (!m) return;
+    var id = m[1], img = new Image();
+    img.onload = function () {
+      if (img.naturalWidth < 200) return;
+      a.querySelector('small').textContent = 'Tap to play';
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+        f.title = a.querySelector('b').textContent;
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.allowFullscreen = true; f.className = 'short-frame';
+        a.parentNode.replaceChild(f, a);
+      });
+    };
+    img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
+  });
+
+  // Meeting form: builds a ready WhatsApp message; no data leaves the page otherwise.
+  var form = document.getElementById('meet'), send = document.getElementById('m-send');
+  function build() {
+    var v = function (id) { return document.getElementById(id).value.trim(); };
+    var lines = ['Hello Rahul sir, I would like to book a meeting.'];
+    if (v('m-name')) lines.push('Name: ' + v('m-name'));
+    if (v('m-company')) lines.push('Company: ' + v('m-company'));
+    lines.push('Purpose: ' + v('m-topic'));
+    if (v('m-date')) lines.push('Preferred date: ' + v('m-date'));
+    if (v('m-note')) lines.push('Message: ' + v('m-note'));
+    send.href = 'https://wa.me/919555500200?text=' + encodeURIComponent(lines.join('\n'));
+  }
+  form.addEventListener('input', build);
+  form.addEventListener('submit', function (e) { e.preventDefault(); build(); send.click(); });
+  build();
+})();
+</script>
+</body>
+</html>
