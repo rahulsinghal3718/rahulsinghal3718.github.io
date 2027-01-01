@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.rahulsinghal.co/sitemap.xml
