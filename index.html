@@ -431,11 +431,11 @@ form.meet { padding: clamp(22px, 3vw, 34px); display: grid; gap: 15px; color: va
     .then(function (d) {
       var v = (d.videos || []).filter(function (x) { return /^[\w-]{11}$/.test(x.id) && x.title; });
       if (v.length < 3) return;
-      var base = list.children[0], cards = v.map(function (x) {
+      var base = list.children[0], cards = v.map(function (x, i) {
         var c = base.cloneNode(true);
         c.style.transform = '';
         c.querySelector('a').href = 'https://youtube.com/shorts/' + x.id;
-        c.querySelector('img').src = 'img/covers/' + (x.cover >= 1 && x.cover <= 9 ? x.cover : 1) + '.webp';
+        c.querySelector('img').src = 'img/covers/' + (x.cover >= 1 && x.cover <= 9 ? x.cover : i % 9 + 1) + '.webp';
         c.querySelector('b').textContent = x.title;
         c.querySelector('small').textContent = day(x.date);
         return c;
