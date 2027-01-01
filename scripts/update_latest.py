@@ -27,6 +27,23 @@ def parse(xml, hide=()):
     return [v for _, v in sorted(out, key=lambda x: x[0], reverse=True)[:COUNT]]
 
 
+def add_covers(videos, old):
+    """Nine covers with the founder's own photos. A video keeps its cover; no two on the page are the same."""
+    used = [old[v["id"]] for v in videos if old.get(v["id"])]
+    last = next((old[v["id"]] for v in videos if old.get(v["id"])), 0)
+    for v in reversed(videos):
+        c = old.get(v["id"])
+        if not c:
+            c = last
+            for _ in range(9):
+                c = c % 9 + 1
+                if c not in used:
+                    break
+            used.append(c)
+            last = c
+        v["cover"] = c
+
+
 def fetch():
     url = "https://www.youtube.com/feeds/videos.xml?channel_id=" + CHANNEL
     for i in range(6):
@@ -43,6 +60,11 @@ if __name__ == "__main__":
     videos = parse(fetch(), hide)
     if len(videos) < 3:
         sys.exit("Too few videos found; the website keeps yesterday's list.")
+    try:
+        old = {v["id"]: v.get("cover") for v in json.load(open(os.path.join(ROOT, "latest.json"), encoding="utf-8"))["videos"]}
+    except Exception:
+        old = {}
+    add_covers(videos, old)
     ist = datetime.datetime.now(IST)
     with open(os.path.join(ROOT, "latest.json"), "w", encoding="utf-8") as f:
         json.dump({"updated": ist.strftime("%Y-%m-%d"), "videos": videos}, f, ensure_ascii=False, indent=1)
