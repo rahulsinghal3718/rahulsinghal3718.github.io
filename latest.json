@@ -2,6 +2,12 @@
  "updated": "2027-01-02",
  "videos": [
   {
+   "id": "vc-5dKbxbwI",
+   "title": "Salary Automation at Richa Group 🏆 100% Written, 0% Verbal",
+   "date": "2027-01-02",
+   "cover": 6
+  },
+  {
    "id": "saYQtZAMYTA",
    "title": "What Problem Are You Solving That Others Ignore?",
    "date": "2027-01-02",
@@ -30,12 +36,6 @@
    "title": "Thank You 2026 🙏 One Year, One Journey",
    "date": "2027-01-01",
    "cover": 5
-  },
-  {
-   "id": "1tfIBGNriIQ",
-   "title": "2026 in one minute: thank you 🙏 Welcome 2027",
-   "date": "2027-01-01",
-   "cover": 6
   }
  ]
 }
