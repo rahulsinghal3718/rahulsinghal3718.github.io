@@ -28,15 +28,15 @@ def parse(xml, hide=()):
 
 
 def add_covers(videos, old):
-    """Nine covers with the founder's own photos. A video keeps its cover; no two on the page are the same."""
+    """Thirteen covers, each a different scene, with the founder's own photos. A video keeps its cover; no two on the page are the same."""
     used = [old[v["id"]] for v in videos if old.get(v["id"])]
     last = next((old[v["id"]] for v in videos if old.get(v["id"])), 0)
     for v in reversed(videos):
         c = old.get(v["id"])
         if not c:
             c = last
-            for _ in range(9):
-                c = c % 9 + 1
+            for _ in range(13):
+                c = c % 13 + 1
                 if c not in used:
                     break
             used.append(c)
